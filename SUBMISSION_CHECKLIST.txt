@@ -1,0 +1,9 @@
+SUBMISSION CHECKLIST
+[ ] GitHub repository URL with complete React source and reviewer access
+[ ] Live frontend deployment URL and note on local registration API requirements
+[ ] README.md: install commands, components, breakpoints, API environment configuration, testing results
+[ ] Completed QA_TEST_CASES.csv (25 genuine results)
+[ ] Completed BROWSER_TEST_MATRIX.csv and genuine responsive screenshots
+[ ] COMPLETION_NOTE.txt describing work, test environments and remaining limitations
+[ ] One Google Drive folder with all outputs and authorized reviewer Viewer permission
+

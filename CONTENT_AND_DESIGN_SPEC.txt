@@ -1,0 +1,31 @@
+VORTEX SCHOOL INDIA | LANDING PAGE CONTENT AND DESIGN SPECIFICATION
+
+Audience: Students and early-career learners seeking practical, guided skills development in India.
+Purpose: Collect expressions of interest for learning programs; do not claim admission, placement or certification.
+Brand voice: encouraging, credible, clear, inclusive. Do not invent outcomes, accreditations, jobs or course fees.
+Colors: Deep Navy #10243A; Action Blue #1B72E8; Aqua #49D3C4; Light Background #F1F6FC; Body #122940; Muted #5B7087.
+Typography: Inter or accessible system sans-serif; use local font fallback, do not bundle licensed font files.
+References: DESIGN_REFERENCES/desktop_1440.png (1440px); mobile_390.png (390px). Designs depict the intended appearance, not an already completed site.
+Navigation: Benefits -> #benefits; Programs -> #programs; FAQs -> #faq; Register now -> #register.
+Hero eyebrow: LEARN WITH PURPOSE
+Hero H1: Practical skills for a changing world
+Hero body: Explore focused learning programs designed to help students build confidence, creativity and career-ready skills.
+Hero CTA: Explore programs -> #programs
+Benefits heading: Why Vortex School?
+Benefits: Guided learning / Clear lessons and structured progress; Practical projects / Apply knowledge with real activities; Flexible pathways / Choose a program that fits your goals.
+Programs heading: Explore our programs
+Program 1: Digital Foundations / Build confident digital habits / Practical tools for everyday learning.
+Program 2: Career Skills / Communicate and collaborate / Project-led communication skills.
+Program 3: Applied Technology / Create and solve problems / Hands-on exploration with guidance.
+Registration heading: Start your learning journey
+Intro: Register your interest and we will share next steps.
+Fields: Full name (required), email address (required), organisation (optional), consent checkbox (required).
+Consent label: I agree to be contacted about learning programs.
+Button: Submit interest. Success: Thank you. Your interest has been recorded. Error: Unable to save your interest. Please try again.
+FAQs:
+Who can join the programs? Anyone exploring practical learning opportunities can register interest; program suitability is confirmed in follow-up.
+Will I receive confirmation? The registration API confirms submission. Follow-up contact is not guaranteed within a fixed time.
+Footer: Vortex School India | Learning with purpose. Contact channel is the interest form only. Do not invent physical address or telephone.
+Image assets: BRAND_ASSETS/vortex_school_logo.svg, learning_illustration.webp, program_01.webp, program_02.webp, program_03.webp.
+Responsive target: widths 320, 375, 390, 768 and 1440px. No horizontal scroll; navigation collapses on narrow screens. Use meaningful alt text, keyboard operable menu and accessible form errors.
+API: POST http://127.0.0.1:8765/api/register (local); GET /health. For deployed frontend, use VITE_API_BASE_URL and document that the supplied local API is not a public backend.
